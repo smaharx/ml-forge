@@ -1,8 +1,8 @@
-# ML Forge
+# **ML Forge**
 
 Machine Learning lab work, exercises, datasets, and experiments organized by week.
 
-## Repository Structure
+## **Repository Structure**
 
 ```text
 ml-forge/
@@ -40,5 +40,10 @@ ml-forge/
 │   ├── clean_churn.csv
 │   └── svm_predictions.csv
 │
+├── Week9/
+│   ├── Lab09_shahzaib(023-24-0282).ipynb
+│   └── healthcare-dataset-stroke-data.csv
+│
 ├── .gitignore
 └── README.md
+```
